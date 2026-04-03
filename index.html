@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Anubhav Singh — Space Cosmos Portfolio</title>
+<link rel="stylesheet" href="style.css"/>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,300;0,400;0,600;0,700;1,300&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+<canvas id="cs-canvas"></canvas>
+
+<!-- NAV -->
+<nav class="cs-nav" id="cs-nav">
+  <div class="cs-nav-inner">
+    <a href="#home" class="cs-logo">AK</a>
+    <ul class="cs-links">
+      <li><a href="#home">Origin</a></li>
+      <li><a href="#about">Mission</a></li>
+      <li><a href="#skills">Systems</a></li>
+      <li><a href="#experience">Log</a></li>
+      <li><a href="#projects">Missions</a></li>
+      <li><a href="#education">Academy</a></li>
+      <li><a href="#contact">Signal</a></li>
+    </ul>
+    <a href="resume.pdf" download class="cs-btn cs-resume-btn"><i class="fas fa-download"></i> Resume</a>
+    <button id="cs-hbg" class="cs-hbg"><i class="fas fa-bars"></i></button>
+    <div class="cs-mobile" id="cs-mobile">
+      <a href="#home">Origin</a><a href="#about">Mission</a>
+      <a href="#skills">Systems</a><a href="#experience">Log</a>
+      <a href="#projects">Missions</a><a href="#education">Academy</a>
+      <a href="#contact">Signal</a>
+      <a href="resume.pdf" download>Download Resume</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="cs-hero">
+  <div class="cs-hero-inner">
+    <div class="cs-hero-text reveal">
+      <p class="cs-hero-greeting">Senior Backend & AI/ML Engineer</p>
+      <h1 class="cs-hero-name">Anubhav<br/><span>Singh</span></h1>
+      <div class="cs-typing-wrap">
+        <span id="typed-text" class="cs-typed"></span><span class="cs-cursor">|</span>
+      </div>
+      <p class="cs-hero-bio">Senior Backend & AI/ML Engineer with 4+ years building scalable distributed systems, production ML pipelines, and GenAI applications. Currently <strong>MTS-3 @ Aishan.ai</strong>, Bengaluru.</p>
+      <div class="cs-hero-pills">
+        <span><i class="fas fa-map-marker-alt"></i> Bengaluru, India</span>
+        <span><i class="fas fa-code"></i> 400+ GFG</span>
+        <span><i class="fas fa-star"></i> 5★ CodeChef</span>
+        <span><i class="fas fa-brain"></i> AI/ML</span>
+      </div>
+      <div class="cs-hero-btns">
+        <a href="#contact" class="cs-btn cs-primary">Get in Touch</a>
+        <a href="resume.pdf" download class="cs-btn cs-outline"><i class="fas fa-download"></i> Resume</a>
+        <a href="https://www.linkedin.com/in/anubhuv-kumar-43a9241b1" target="_blank" class="cs-btn cs-icon-btn"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com/anubhav2103" target="_blank" class="cs-btn cs-icon-btn"><i class="fab fa-github"></i></a>
+      </div>
+    </div>
+    <div class="cs-hero-img reveal">
+      <div class="cs-photo-frame">
+        <img src="profile.jpg" alt="Anubhav Singh" class="cs-photo"/>
+        <div class="cs-photo-glow"></div>
+      </div>
+      <div class="cs-hero-stats">
+        <div class="cs-stat"><strong><span class="counter" data-target="450">0</span>+</strong><span>LeetCode</span></div>
+        <div class="cs-stat"><strong><span class="counter" data-target="400">0</span>+</strong><span>GFG</span></div>
+        <div class="cs-stat"><strong>9.1</strong><span>CGPA</span></div>
+        <div class="cs-stat"><strong><span class="counter" data-target="19">0</span>+</strong><span>Certs</span></div>
+        <div class="cs-stat"><strong>4+</strong><span>Years XP</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="cs-section">
+  <div class="cs-container">
+    <div class="cs-label reveal">01</div><h2 class="cs-title reveal">About Me</h2>
+    <div class="cs-about-grid">
+      <div class="cs-about-text reveal">
+        <p>A Senior Software Engineer with <strong>4+ years</strong> of professional experience architecting
+scalable, high-performance backend systems and AI/ML pipelines. Currently serving as <strong>MTS-3 at Aishan.ai</strong>,
+Bengaluru — crafting enterprise-grade microservices, distributed architectures, and production ML infrastructure.
+
+My core expertise spans <strong>Java, Spring Boot, Apache Kafka, Redis, Docker, Kubernetes, GCP/AWS</strong> for
+backend engineering, combined with deep hands-on experience in <strong>Python, TensorFlow, PyTorch, Scikit-learn,
+LangChain, RAG pipelines, and LLM agents</strong> for AI and ML.
+
+At Eshopbox, I led the development of real-time logistics systems processing 50K+ events/day, built predictive
+ML models achieving 87% accuracy for shipment delay prediction, and engineered financial anomaly detection
+systems that prevented ₹12L+ in billing discrepancies. At CSG International, I refactored enterprise telecom
+billing platforms, achieving 50% execution time improvements.
+
+Beyond backend and ML, I'm proficient in frontend technologies — <strong>React.js, Next.js, HTML5, CSS3,
+JavaScript ES6+, Material UI, Tailwind CSS, and Flutter</strong> — enabling me to deliver end-to-end solutions.
+
+I'm an active competitive programmer with <strong>400+ GFG problems, 450+ LeetCode, 5★ CodeChef,
+5★ HackerRank</strong>, and hold <strong>19+ professional certifications</strong> including AWS, Cisco CCNA, and more.
+I completed my B.Tech in Computer Science from VelTech University with a <strong>CGPA of 9.1/10</strong>.
+I also speak Chinese (Mandarin) alongside English and Hindi.</p>
+      </div>
+      <div class="cs-about-info reveal">
+        <div class="cs-info-item"><i class="fas fa-envelope"></i><span>anubhuv007@gmail.com</span></div>
+        <div class="cs-info-item"><i class="fas fa-phone"></i><span>+91 8580107544</span></div>
+        <div class="cs-info-item"><i class="fas fa-map-marker-alt"></i><span>Bengaluru, Karnataka, India</span></div>
+        <div class="cs-info-item"><i class="fab fa-github"></i><span>github.com/anubhav2103</span></div>
+        <div class="cs-info-item"><i class="fab fa-linkedin"></i><span>anubhuv-kumar-43a9241b1</span></div>
+        <div class="cs-info-item"><i class="fas fa-language"></i><span>English, Hindi, Chinese (Mandarin)</span></div>
+        <div class="cs-info-item"><i class="fas fa-briefcase"></i><span>MTS-3 @ Aishan.ai</span></div>
+      </div>
+    </div>
+    <div class="cs-story reveal">
+      <h3 class="cs-story-title">Professional Journey</h3>
+      <div class="cs-story-content">
+        <p><strong>Chapter 1: Foundation (2018–2022)</strong> — During my B.Tech at VelTech University (CGPA 9.1),
+I built a strong CS foundation in data structures, algorithms, OOP, databases, and networking. I interned at
+BSNL (networking), NEO Foundation (full-stack web), The Sparks Foundation (web dev with Razorpay), and TekIP
+Knowledge Consulting (Java, Hibernate, React). Each role deepened my practical engineering skills.
+
+<strong>Chapter 2: Enterprise Telecom (2022–2023)</strong> — At CSG International, I worked on the SingleView
+telecom billing platform — an enterprise-grade rating and charging system. I refactored legacy Java codebases
+using Streams and Lambda expressions, improving execution time by 50%. I built comprehensive REST APIs,
+mastered PL/SQL and Oracle DB optimization, and established test coverage standards across the team.
+
+<strong>Chapter 3: Logistics & Scale (2023–2025)</strong> — At Eshopbox (serving brands on Walmart, Amazon, Flipkart),
+I owned mission-critical backend systems. Key achievements include:
+• <strong>V-Measure API</strong>: Automated dimensional weight billing, eliminating manual errors and 3PL disputes
+• <strong>Wallet Automation</strong>: Built Razorpay-integrated financial system for brand credits/debits/refunds — 70% reduction in manual finance work
+• <strong>JWT/RBAC Security</strong>: Implemented token-based auth with role-based access — 40% reduction in unauthorized access
+• <strong>3PL Real-Time Sync</strong>: Kafka-based event streaming for live shipment tracking across multiple logistics partners
+• <strong>ML Systems</strong>: Built shipment delay prediction (87% accuracy), anomaly detection in billing, and demand forecasting models
+
+<strong>Chapter 4: AI-First Engineering (2026–Present)</strong> — At Aishan.ai as MTS-3, I'm building the next generation
+of AI-powered backend infrastructure. My work spans enterprise ML data pipelines, LLM-powered internal tools,
+RAG systems for document Q&A, and distributed inference infrastructure. I combine my deep backend expertise with
+cutting-edge AI to build systems that are production-ready from Day 1.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="cs-section cs-alt">
+  <div class="cs-container">
+    <div class="cs-label reveal">02</div><h2 class="cs-title reveal">Tech Stack</h2>
+    <div class="cs-skills-grid">
+      
+      <div class="cs-skill-group reveal">
+        <h3><i class="fas fa-code"></i> Languages</h3>
+        <div class="cs-skill-row"><span>Java</span><div class="cs-bar"><div class="cs-fill" data-w="95"></div></div><span class="cs-pct">95%</span></div>
+<div class="cs-skill-row"><span>Python</span><div class="cs-bar"><div class="cs-fill" data-w="88"></div></div><span class="cs-pct">88%</span></div>
+<div class="cs-skill-row"><span>JavaScript / ES6+</span><div class="cs-bar"><div class="cs-fill" data-w="82"></div></div><span class="cs-pct">82%</span></div>
+<div class="cs-skill-row"><span>SQL / PL/SQL</span><div class="cs-bar"><div class="cs-fill" data-w="88"></div></div><span class="cs-pct">88%</span></div>
+<div class="cs-skill-row"><span>C / C++</span><div class="cs-bar"><div class="cs-fill" data-w="70"></div></div><span class="cs-pct">70%</span></div>
+<div class="cs-skill-row"><span>TypeScript</span><div class="cs-bar"><div class="cs-fill" data-w="72"></div></div><span class="cs-pct">72%</span></div>
+
+      </div>
+
+      <div class="cs-skill-group reveal">
+        <h3><i class="fas fa-server"></i> Backend & Frameworks</h3>
+        <div class="cs-skill-row"><span>Spring Boot / MVC</span><div class="cs-bar"><div class="cs-fill" data-w="95"></div></div><span class="cs-pct">95%</span></div>
+<div class="cs-skill-row"><span>Hibernate / JPA</span><div class="cs-bar"><div class="cs-fill" data-w="90"></div></div><span class="cs-pct">90%</span></div>
+<div class="cs-skill-row"><span>Node.js / Express</span><div class="cs-bar"><div class="cs-fill" data-w="78"></div></div><span class="cs-pct">78%</span></div>
+<div class="cs-skill-row"><span>REST APIs / gRPC</span><div class="cs-bar"><div class="cs-fill" data-w="95"></div></div><span class="cs-pct">95%</span></div>
+<div class="cs-skill-row"><span>Microservices Architecture</span><div class="cs-bar"><div class="cs-fill" data-w="92"></div></div><span class="cs-pct">92%</span></div>
+<div class="cs-skill-row"><span>FastAPI / Flask</span><div class="cs-bar"><div class="cs-fill" data-w="82"></div></div><span class="cs-pct">82%</span></div>
+
+      </div>
+
+      <div class="cs-skill-group reveal">
+        <h3><i class="fas fa-brain"></i> AI / ML / Deep Learning</h3>
+        <div class="cs-skill-row"><span>TensorFlow / Keras</span><div class="cs-bar"><div class="cs-fill" data-w="85"></div></div><span class="cs-pct">85%</span></div>
+<div class="cs-skill-row"><span>PyTorch</span><div class="cs-bar"><div class="cs-fill" data-w="82"></div></div><span class="cs-pct">82%</span></div>
+<div class="cs-skill-row"><span>Scikit-learn / XGBoost / LightGBM</span><div class="cs-bar"><div class="cs-fill" data-w="88"></div></div><span class="cs-pct">88%</span></div>
+<div class="cs-skill-row"><span>NLP / Transformers / BERT</span><div class="cs-bar"><div class="cs-fill" data-w="80"></div></div><span class="cs-pct">80%</span></div>
+<div class="cs-skill-row"><span>Computer Vision (CNN)</span><div class="cs-bar"><div class="cs-fill" data-w="78"></div></div><span class="cs-pct">78%</span></div>
+<div class="cs-skill-row"><span>Time Series / SARIMA</span><div class="cs-bar"><div class="cs-fill" data-w="82"></div></div><span class="cs-pct">82%</span></div>
+
+      </div>
+
+      <div class="cs-skill-group reveal">
+        <h3><i class="fas fa-robot"></i> GenAI & LLMs</h3>
+        <div class="cs-skill-row"><span>LangChain / LlamaIndex</span><div class="cs-bar"><div class="cs-fill" data-w="85"></div></div><span class="cs-pct">85%</span></div>
+<div class="cs-skill-row"><span>OpenAI GPT-4 / Claude / Gemini</span><div class="cs-bar"><div class="cs-fill" data-w="88"></div></div><span class="cs-pct">88%</span></div>
+<div class="cs-skill-row"><span>RAG Pipelines / Vector DBs</span><div class="cs-bar"><div class="cs-fill" data-w="85"></div></div><span class="cs-pct">85%</span></div>
+<div class="cs-skill-row"><span>Fine-tuning (LoRA/QLoRA/PEFT)</span><div class="cs-bar"><div class="cs-fill" data-w="78"></div></div><span class="cs-pct">78%</span></div>
+<div class="cs-skill-row"><span>Prompt Engineering</span><div class="cs-bar"><div class="cs-fill" data-w="88"></div></div><span class="cs-pct">88%</span></div>
+<div class="cs-skill-row"><span>LLM Agents / ReAct / Tool Use</span><div class="cs-bar"><div class="cs-fill" data-w="82"></div></div><span class="cs-pct">82%</span></div>
+
+      </div>
+
+      <div class="cs-skill-group reveal">
+        <h3><i class="fas fa-database"></i> Databases</h3>
+        <div class="cs-skill-row"><span>PostgreSQL / MySQL / Oracle</span><div class="cs-bar"><div class="cs-fill" data-w="90"></div></div><span class="cs-pct">90%</span></div>
+<div class="cs-skill-row"><span>MongoDB / Cassandra</span><div class="cs-bar"><div class="cs-fill" data-w="85"></div></div><span class="cs-pct">85%</span></div>
+<div class="cs-skill-row"><span>Redis</span><div class="cs-bar"><div class="cs-fill" data-w="85"></div></div><span class="cs-pct">85%</span></div>
+<div class="cs-skill-row"><span>Elasticsearch</span><div class="cs-bar"><div class="cs-fill" data-w="78"></div></div><span class="cs-pct">78%</span></div>
+<div class="cs-skill-row"><span>Pinecone / Chroma / Qdrant</span><div class="cs-bar"><div class="cs-fill" data-w="80"></div></div><span class="cs-pct">80%</span></div>
+
+      </div>
+
+      <div class="cs-skill-group reveal">
+        <h3><i class="fas fa-cloud"></i> Cloud & DevOps</h3>
+        <div class="cs-skill-row"><span>Docker / Kubernetes</span><div class="cs-bar"><div class="cs-fill" data-w="85"></div></div><span class="cs-pct">85%</span></div>
+<div class="cs-skill-row"><span>GCP / GKE / Vertex AI</span><div class="cs-bar"><div class="cs-fill" data-w="82"></div></div><span class="cs-pct">82%</span></div>
+<div class="cs-skill-row"><span>AWS (S3, Lambda, EC2)</span><div class="cs-bar"><div class="cs-fill" data-w="80"></div></div><span class="cs-pct">80%</span></div>
+<div class="cs-skill-row"><span>Apache Kafka / RabbitMQ</span><div class="cs-bar"><div class="cs-fill" data-w="90"></div></div><span class="cs-pct">90%</span></div>
+<div class="cs-skill-row"><span>CI/CD / GitLab / GitHub Actions</span><div class="cs-bar"><div class="cs-fill" data-w="85"></div></div><span class="cs-pct">85%</span></div>
+<div class="cs-skill-row"><span>MLflow / DVC / W&B</span><div class="cs-bar"><div class="cs-fill" data-w="78"></div></div><span class="cs-pct">78%</span></div>
+
+      </div>
+
+      <div class="cs-skill-group reveal">
+        <h3><i class="fas fa-desktop"></i> Frontend</h3>
+        <div class="cs-skill-row"><span>React.js / Next.js</span><div class="cs-bar"><div class="cs-fill" data-w="80"></div></div><span class="cs-pct">80%</span></div>
+<div class="cs-skill-row"><span>HTML5 / CSS3 / Tailwind</span><div class="cs-bar"><div class="cs-fill" data-w="82"></div></div><span class="cs-pct">82%</span></div>
+<div class="cs-skill-row"><span>Material UI / Bootstrap</span><div class="cs-bar"><div class="cs-fill" data-w="78"></div></div><span class="cs-pct">78%</span></div>
+<div class="cs-skill-row"><span>Flutter</span><div class="cs-bar"><div class="cs-fill" data-w="68"></div></div><span class="cs-pct">68%</span></div>
+
+      </div>
+    </div>
+    <div class="cs-tag-cloud reveal">
+      <span>System Design</span><span>Distributed Systems</span><span>Event-Driven Architecture</span>
+      <span>CQRS</span><span>Domain-Driven Design</span><span>JWT/RBAC</span>
+      <span>GraphQL</span><span>WebSockets</span><span>OAuth2</span>
+      <span>Data Modeling</span><span>ETL Pipelines</span>
+      <span>Feature Engineering</span><span>Model Serving</span><span>A/B Testing</span>
+      <span>Prompt Engineering</span><span>Embeddings</span><span>Vector Search</span>
+      <span>RAG</span><span>Fine-tuning</span><span>MLOps</span>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="cs-section">
+  <div class="cs-container">
+    <div class="cs-label reveal">03</div><h2 class="cs-title reveal">Work Experience</h2>
+    <div class="cs-timeline">
+      
+      <div class="cs-exp-item reveal">
+        <div class="cs-exp-marker"></div>
+        <div class="cs-exp-card">
+          <span class="cs-badge current">CURRENT</span>
+          <h3>MTS-3 Backend & AI Engineer</h3>
+          <h4>Aishan.ai · Bengaluru, India</h4>
+          <p class="cs-exp-date"><i class="fas fa-calendar"></i> 2026 – Present</p>
+          <ul><li>Architecting enterprise-grade microservices and distributed AI inference infrastructure</li><li>Building production ML data pipelines processing 100K+ events/day with Kafka Streams</li><li>Developing RAG-based document Q&A system with LangChain, ChromaDB, and GPT-4</li><li>Implementing LLM-powered internal tools for automated code review and report generation</li><li>Designing event-driven AI workflows with Spring Boot, Redis caching, and GCP Vertex AI</li></ul>
+          <div class="cs-exp-tags"><span>Java</span><span>Spring Boot</span><span>Kafka</span><span>Python</span><span>LangChain</span><span>GCP</span><span>Docker</span><span>K8s</span></div>
+        </div>
+      </div>
+
+      <div class="cs-exp-item reveal">
+        <div class="cs-exp-marker"></div>
+        <div class="cs-exp-card">
+          
+          <h3>Back End Developer</h3>
+          <h4>Eshopbox · Gurugram, Haryana</h4>
+          <p class="cs-exp-date"><i class="fas fa-calendar"></i> Aug 2023 – Dec 2025 · 2 yrs 5 mos</p>
+          <ul><li>Implemented V-Measure API to automate weight-based billing — eliminated manual calculation errors across all 3PL partners</li><li>Built wallet automation system (credits, debits, refunds) integrated with Razorpay — reducing manual finance effort by 70%</li><li>Implemented JWT-based RBAC and idempotent APIs to secure wallet transactions — 40% reduction in unauthorized access</li><li>Engineered real-time 3PL synchronization using Kafka event streams, REST APIs, and intelligent retry strategies</li><li>Built shipment delay prediction model (XGBoost, 87% accuracy) reducing customer support tickets by 35%</li><li>Developed financial anomaly detection (LSTM + Isolation Forest) preventing ₹12L+ billing discrepancies</li><li>Created inventory demand forecasting (SARIMA + LightGBM) reducing stockouts by 28%</li><li>Optimized OMS/WMS high-volume pipelines improving throughput by 40%</li></ul>
+          <div class="cs-exp-tags"><span>Java</span><span>Spring Boot</span><span>Kafka</span><span>Redis</span><span>Cassandra</span><span>MongoDB</span><span>Docker</span><span>GKE</span><span>AWS S3</span><span>Python</span><span>XGBoost</span><span>PyTorch</span></div>
+        </div>
+      </div>
+
+      <div class="cs-exp-item reveal">
+        <div class="cs-exp-marker"></div>
+        <div class="cs-exp-card">
+          
+          <h3>Software Development Engineer</h3>
+          <h4>CSG International · Greater Bengaluru · Hybrid</h4>
+          <p class="cs-exp-date"><i class="fas fa-calendar"></i> Jul 2022 – Aug 2023 · 1 yr 2 mos</p>
+          <ul><li>Contributed to SingleView telecom billing platform — enterprise rating and charging system</li><li>Refactored legacy Java code with Streams & Lambda expressions — 50% execution time improvement</li><li>Built comprehensive REST APIs with Spring Framework and implemented PL/SQL stored procedures</li><li>Integrated secure Razorpay payment APIs with proper webhook verification</li><li>Established unit and integration test coverage standards achieving 85%+ code coverage</li></ul>
+          <div class="cs-exp-tags"><span>Java</span><span>Spring Framework</span><span>REST APIs</span><span>PL/SQL</span><span>Oracle DB</span><span>SoapUI</span><span>Jira</span><span>Linux</span></div>
+        </div>
+      </div>
+
+      <div class="cs-exp-item reveal">
+        <div class="cs-exp-marker"></div>
+        <div class="cs-exp-card">
+          
+          <h3>SDE Grad Intern</h3>
+          <h4>CSG International · Greater Bengaluru</h4>
+          <p class="cs-exp-date"><i class="fas fa-calendar"></i> Jan 2022 – Jun 2022 · 6 mos</p>
+          <ul><li>Developed and customized rating and billing functions using EPM and Perl</li><li>Built and managed databases for telecom product subscriptions</li><li>Learned enterprise software development practices and agile methodologies</li></ul>
+          <div class="cs-exp-tags"><span>Java</span><span>EPM</span><span>Perl</span><span>Databases</span><span>OOP</span></div>
+        </div>
+      </div>
+
+      <div class="cs-exp-item reveal">
+        <div class="cs-exp-marker"></div>
+        <div class="cs-exp-card">
+          
+          <h3>Trainee Software Engineer</h3>
+          <h4>TekIP Knowledge Consulting Pvt. Ltd. · Noida · Apprenticeship</h4>
+          <p class="cs-exp-date"><i class="fas fa-calendar"></i> Oct 2021 – Jan 2022 · 4 mos</p>
+          <ul><li>Built full-stack web applications using React.js, Node.js, and Java Servlets</li><li>Designed database schemas with Hibernate ORM and PL/SQL</li></ul>
+          <div class="cs-exp-tags"><span>JavaScript</span><span>React.js</span><span>PL/SQL</span><span>Hibernate</span><span>Servlets</span></div>
+        </div>
+      </div>
+
+      <div class="cs-exp-item reveal">
+        <div class="cs-exp-marker"></div>
+        <div class="cs-exp-card">
+          
+          <h3>Web Developer Intern</h3>
+          <h4>The Sparks Foundation · India · Remote</h4>
+          <p class="cs-exp-date"><i class="fas fa-calendar"></i> Jan 2021 – Feb 2021 · 2 mos</p>
+          <p>Built a Donation Website with Razorpay payment gateway integration</p>
+          <div class="cs-exp-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Razorpay</span><span>React.js</span></div>
+        </div>
+      </div>
+
+      <div class="cs-exp-item reveal">
+        <div class="cs-exp-marker"></div>
+        <div class="cs-exp-card">
+          
+          <h3>Web Developer Intern</h3>
+          <h4>National Engineering Olympiad · India</h4>
+          <p class="cs-exp-date"><i class="fas fa-calendar"></i> Oct 2020 – Nov 2020 · 2 mos</p>
+          <p>Managed frontend of NEO Foundation Website — built payment-integrated site with real-time DB updates</p>
+          <div class="cs-exp-tags"><span>React.js</span><span>Node.js</span><span>JavaScript</span><span>Java</span><span>SQL</span></div>
+        </div>
+      </div>
+
+      <div class="cs-exp-item reveal">
+        <div class="cs-exp-marker"></div>
+        <div class="cs-exp-card">
+          
+          <h3>Summer Intern</h3>
+          <h4>BSNL Ltd. · Jamshedpur, Jharkhand</h4>
+          <p class="cs-exp-date"><i class="fas fa-calendar"></i> Jun 2019 – Jul 2019 · 2 mos</p>
+          <p>Studied TCP/IP networking, switching, and routing at BSNL telecommunications center</p>
+          <div class="cs-exp-tags"><span>TCP/IP</span><span>Networking</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="cs-section cs-alt">
+  <div class="cs-container">
+    <div class="cs-label reveal">04</div><h2 class="cs-title reveal">Projects</h2>
+    <div class="cs-projects-grid">
+      
+      <div class="cs-proj-card reveal cs-featured">
+        <div class="cs-proj-badge">Featured</div>
+        <div class="cs-proj-icon"><i class="fas fa-robot"></i></div>
+        <div class="cs-proj-cat">GenAI · Enterprise</div>
+        <h3>Enterprise RAG Document Q&A</h3>
+        <p>Production RAG system for logistics document Q&A over 10K+ internal docs. ChromaDB vector store with OpenAI text-embedding-ada-002, GPT-4 generation via LangChain ConversationalRetrievalChain. Hybrid BM25 + semantic reranking. Reduced ops team doc lookup time by 60%.</p>
+        <div class="cs-proj-tags"><span>LangChain</span><span>OpenAI</span><span>ChromaDB</span><span>FastAPI</span><span>Docker</span></div>
+      </div>
+
+      <div class="cs-proj-card reveal cs-featured">
+        <div class="cs-proj-badge">Featured</div>
+        <div class="cs-proj-icon"><i class="fas fa-shipping-fast"></i></div>
+        <div class="cs-proj-cat">Predictive Analytics · ML</div>
+        <h3>Shipment Delay Prediction System</h3>
+        <p>End-to-end ML pipeline predicting shipment delays using historical 3PL data, weather patterns, and carrier metrics. Kafka-based feature pipeline, XGBoost model with 87% accuracy on 24-hour window. FastAPI serving with sub-50ms latency. Reduced customer support tickets by 35%.</p>
+        <div class="cs-proj-tags"><span>Python</span><span>XGBoost</span><span>Kafka</span><span>FastAPI</span><span>MLflow</span><span>GKE</span></div>
+      </div>
+
+      <div class="cs-proj-card reveal cs-featured">
+        <div class="cs-proj-badge">Featured</div>
+        <div class="cs-proj-icon"><i class="fas fa-code-branch"></i></div>
+        <div class="cs-proj-cat">GenAI · DevOps</div>
+        <h3>AI Code Review Agent</h3>
+        <p>Autonomous code review agent using ReAct reasoning with tool calls to pylint and checkstyle. Structured markdown output with severity ratings. Integrated into GitHub Actions CI pipeline — runs automatically on every PR.</p>
+        <div class="cs-proj-tags"><span>GPT-4</span><span>LangChain</span><span>ReAct</span><span>GitHub Actions</span><span>Python</span></div>
+      </div>
+
+      <div class="cs-proj-card reveal">
+        
+        <div class="cs-proj-icon"><i class="fas fa-shield-alt"></i></div>
+        <div class="cs-proj-cat">ML · FinTech</div>
+        <h3>Financial Anomaly Detection</h3>
+        <p>Isolation Forest + LSTM hybrid model detecting billing anomalies — duplicate billing, unexpected spikes, data integrity violations. Streaming inference over Kafka. Prevented ₹12L+ in billing discrepancies in the first quarter. Slack alerting with auto-ticket creation.</p>
+        <div class="cs-proj-tags"><span>PyTorch</span><span>Kafka Streams</span><span>Scikit-learn</span><span>Redis</span><span>Python</span></div>
+      </div>
+
+      <div class="cs-proj-card reveal">
+        
+        <div class="cs-proj-icon"><i class="fas fa-chart-line"></i></div>
+        <div class="cs-proj-cat">Time Series · ML</div>
+        <h3>Inventory Demand Forecasting</h3>
+        <p>SARIMA + LightGBM ensemble for 30-day inventory demand prediction. Integrated with WMS for automated purchase order suggestions. Reduced stockouts by 28% and improved demand planning accuracy.</p>
+        <div class="cs-proj-tags"><span>Python</span><span>LightGBM</span><span>SARIMA</span><span>MySQL</span><span>Pandas</span></div>
+      </div>
+
+      <div class="cs-proj-card reveal">
+        
+        <div class="cs-proj-icon"><i class="fas fa-headset"></i></div>
+        <div class="cs-proj-cat">NLP · ML</div>
+        <h3>Smart Support Ticket Classifier</h3>
+        <p>BERT-based ticket classification for auto-routing 50K+ historical support tickets. Fine-tuned transformer achieving 93% classification accuracy. Reduced ticket misrouting from 22% to under 3%.</p>
+        <div class="cs-proj-tags"><span>BERT</span><span>HuggingFace</span><span>FastAPI</span><span>Docker</span><span>Python</span></div>
+      </div>
+
+      <div class="cs-proj-card reveal">
+        
+        <div class="cs-proj-icon"><i class="fas fa-wallet"></i></div>
+        <div class="cs-proj-cat">Backend · FinTech</div>
+        <h3>Wallet Automation System</h3>
+        <p>Enterprise financial automation platform with Razorpay integration — automated brand-level credits, debits, and refunds. JWT-based RBAC with idempotent APIs. Reduced manual finance effort by 70%. Handles ₹10Cr+ monthly transaction volume.</p>
+        <div class="cs-proj-tags"><span>Java</span><span>Spring Boot</span><span>Razorpay</span><span>Redis</span><span>Kafka</span><span>MongoDB</span></div>
+      </div>
+
+      <div class="cs-proj-card reveal">
+        
+        <div class="cs-proj-icon"><i class="fas fa-sync"></i></div>
+        <div class="cs-proj-cat">Backend · Distributed Systems</div>
+        <h3>Real-Time 3PL Sync Engine</h3>
+        <p>Event-driven synchronization engine for multiple 3PL logistics providers. Kafka-based event streaming with intelligent retry strategies, dead letter queues, and exactly-once processing semantics. Shipment statuses always in sync across distributed supply chain.</p>
+        <div class="cs-proj-tags"><span>Java</span><span>Kafka</span><span>Spring Boot</span><span>Cassandra</span><span>Docker</span><span>GKE</span></div>
+      </div>
+
+      <div class="cs-proj-card reveal">
+        
+        <div class="cs-proj-icon"><i class="fas fa-route"></i></div>
+        <div class="cs-proj-cat">ML · Optimization</div>
+        <h3>3PL Partner Recommender</h3>
+        <p>Collaborative filtering + business rule engine recommending optimal logistics partners per shipment type. Analyzes carrier performance, cost, delivery speed, and route efficiency. 18% shipping cost reduction.</p>
+        <div class="cs-proj-tags"><span>Python</span><span>Scikit-learn</span><span>Spring Boot</span><span>MySQL</span></div>
+      </div>
+
+      <div class="cs-proj-card reveal">
+        
+        <div class="cs-proj-icon"><i class="fas fa-image"></i></div>
+        <div class="cs-proj-cat">Computer Vision · ML</div>
+        <h3>Product Image Auto-Tagger</h3>
+        <p>CNN-based product categorization from WMS images. MobileNetV2 transfer learning with custom classification head. 91% top-3 accuracy. Reduced per-item categorization from 2 minutes to 2 seconds.</p>
+        <div class="cs-proj-tags"><span>TensorFlow</span><span>CNN</span><span>Docker</span><span>REST API</span><span>Python</span></div>
+      </div>
+
+      <div class="cs-proj-card reveal">
+        
+        <div class="cs-proj-icon"><i class="fas fa-virus"></i></div>
+        <div class="cs-proj-cat">Full Stack · Data Viz</div>
+        <h3>COVID-19 Real-Time Tracker</h3>
+        <p>MERN full-stack pandemic tracker with Google Maps choropleth visualization, country & state-wise data breakdowns, real-time API integration, and interactive Chart.js graphs with ML-based trend prediction overlay.</p>
+        <div class="cs-proj-tags"><span>React.js</span><span>Node.js</span><span>Material UI</span><span>Google Maps API</span><span>Chart.js</span></div>
+      </div>
+
+      <div class="cs-proj-card reveal">
+        
+        <div class="cs-proj-icon"><i class="fas fa-file-invoice"></i></div>
+        <div class="cs-proj-cat">GenAI · Document AI</div>
+        <h3>Invoice Processing Pipeline</h3>
+        <p>LLM + OCR hybrid pipeline using LlamaParse and GPT-4 JSON mode for structured PDF field extraction. Processes 500+ invoices/day with 94% accuracy vs 61% regex baseline. PostgreSQL storage with automated reconciliation.</p>
+        <div class="cs-proj-tags"><span>GPT-4</span><span>LlamaParse</span><span>FastAPI</span><span>PostgreSQL</span><span>Python</span></div>
+      </div>
+
+      <div class="cs-proj-card reveal">
+        
+        <div class="cs-proj-icon"><i class="fas fa-database"></i></div>
+        <div class="cs-proj-cat">GenAI · Analytics</div>
+        <h3>Text-to-SQL Assistant</h3>
+        <p>Business analyst-facing natural language to SQL tool. LLM + schema context injection + execution sandbox. Handles complex JOINs, GROUP BY, HAVING. Tested on 200 benchmark queries with 89% accuracy.</p>
+        <div class="cs-proj-tags"><span>GPT-4</span><span>LangChain</span><span>MySQL</span><span>FastAPI</span></div>
+      </div>
+
+      <div class="cs-proj-card reveal">
+        
+        <div class="cs-proj-icon"><i class="fas fa-chart-bar"></i></div>
+        <div class="cs-proj-cat">MLOps</div>
+        <h3>ML Model Monitoring Dashboard</h3>
+        <p>Real-time model performance monitoring: data drift detection (JS divergence), accuracy tracking, feature importance shifts. Prometheus metrics + Grafana dashboards + custom Slack alerting for degradation.</p>
+        <div class="cs-proj-tags"><span>Python</span><span>Prometheus</span><span>Grafana</span><span>FastAPI</span><span>MLflow</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="cs-section">
+  <div class="cs-container">
+    <div class="cs-label reveal">05</div><h2 class="cs-title reveal">Education</h2>
+    <div class="cs-edu-grid">
+      
+      <div class="cs-edu-card reveal">
+        <div class="cs-edu-icon"><i class="fas fa-graduation-cap"></i></div>
+        <h3>B.Tech – Computer Science & Engineering</h3>
+        <h4>Vel Tech Technical University, Chennai</h4>
+        <p class="cs-edu-date">2018 – 2022</p>
+        <p class="cs-edu-grade"><strong>CGPA: 9.1 / 10</strong></p>
+        <p>Organized Codigo Hackathon. 2nd Runner-Up at NIT Jamshedpur National Hackathon. Active in competitive programming, workshops, and tech fests.</p>
+      </div>
+
+      <div class="cs-edu-card reveal">
+        <div class="cs-edu-icon"><i class="fas fa-graduation-cap"></i></div>
+        <h3>ISC – Computer Science</h3>
+        <h4>Kendriya Vidyalaya</h4>
+        <p class="cs-edu-date">2016 – 2018</p>
+        <p class="cs-edu-grade"><strong>Grade: A</strong></p>
+        
+      </div>
+    </div>
+    <div class="cs-certs reveal">
+      <h3 class="cs-certs-title">Certifications & Achievements (19+)</h3>
+      <div class="cs-certs-grid">
+        <span class="cs-cert">AWS Cloud Practitioner – Coursera</span><span class="cs-cert">CCNA Python Networking – Cisco</span><span class="cs-cert">Node.js Specialization – upGrad</span><span class="cs-cert">Deep Learning Specialization – Coursera (Andrew Ng)</span><span class="cs-cert">Machine Learning – Stanford Online</span><span class="cs-cert">TensorFlow Developer Certificate</span><span class="cs-cert">Google Cloud Professional Data Engineer</span><span class="cs-cert">EF SET English C2 Proficiency</span><span class="cs-cert">NIT Jamshedpur Hackathon 2nd Runner-Up</span><span class="cs-cert">JEE Mains AIR 5634</span><span class="cs-cert">HackerRank 5★ Problem Solving</span><span class="cs-cert">CodeChef 5★ (Gold Badge)</span><span class="cs-cert">Spring Boot Microservices – Udemy</span><span class="cs-cert">Apache Kafka Mastery – Confluent</span><span class="cs-cert">Docker & Kubernetes – LinkedIn Learning</span><span class="cs-cert">System Design – Educative.io</span><span class="cs-cert">React Complete Guide – Udemy</span><span class="cs-cert">LangChain for LLM Applications – DeepLearning.AI</span><span class="cs-cert">Prompt Engineering – OpenAI</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="cs-section cs-alt">
+  <div class="cs-container">
+    <div class="cs-label reveal">06</div><h2 class="cs-title reveal">Contact</h2>
+    <div class="cs-contact-grid">
+      <div class="cs-contact-info reveal">
+        <p class="cs-contact-intro">I'm open to senior backend engineering, AI/ML engineering, technical leadership, and consulting roles. Let's connect!</p>
+        <a href="mailto:anubhuv007@gmail.com" class="cs-contact-link"><i class="fas fa-envelope"></i><span>anubhuv007@gmail.com</span></a>
+        <a href="tel:+91 8580107544" class="cs-contact-link"><i class="fas fa-phone"></i><span>+91 8580107544</span></a>
+        <a href="https://www.linkedin.com/in/anubhuv-kumar-43a9241b1" target="_blank" class="cs-contact-link"><i class="fab fa-linkedin"></i><span>anubhuv-kumar-43a9241b1</span></a>
+        <a href="https://github.com/anubhav2103" target="_blank" class="cs-contact-link"><i class="fab fa-github"></i><span>github.com/anubhav2103</span></a>
+        <a href="resume.pdf" download class="cs-btn cs-primary" style="margin-top:20px"><i class="fas fa-download"></i> Download Resume</a>
+      </div>
+      <form class="cs-contact-form reveal" onsubmit="handleForm(event)">
+        <div class="cs-form-group"><label>Your Name</label><input type="text" placeholder="John Doe" required/></div>
+        <div class="cs-form-group"><label>Your Email</label><input type="email" placeholder="john@example.com" required/></div>
+        <div class="cs-form-group"><label>Message</label><textarea rows="5" placeholder="Tell me about your project..." required></textarea></div>
+        <button type="submit" class="cs-btn cs-primary" style="width:100%">Send Message <i class="fas fa-paper-plane"></i></button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="cs-footer">
+  <p>&copy; 2026 <strong>Anubhav Singh</strong> · MTS-3 Backend & AI/ML Engineer @ Aishan.ai · Bengaluru, India</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
